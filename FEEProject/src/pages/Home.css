@@ -1,0 +1,72 @@
+.benefits-section {
+  background-color: #ffffff;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.benefits-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background-color: var(--bg-main);
+  border-radius: 10px;
+  border: 1px solid #e0f2fe;
+}
+
+.benefit-icon {
+  color: var(--primary-blue);
+}
+
+.benefit-card h4 {
+  font-size: 0.98rem;
+  color: var(--dark-blue);
+}
+
+.benefit-card p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.featured-section {
+  padding: 70px 0;
+}
+
+.featured-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #e0f2fe;
+  color: var(--primary-blue);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.view-more-container {
+  text-align: center;
+  margin-top: 48px;
+}
+
+.view-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 32px;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .benefits-container {
+    grid-template-columns: 1fr;
+  }
+}
